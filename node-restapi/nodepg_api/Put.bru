@@ -1,0 +1,23 @@
+meta {
+  name: Put
+  type: http
+  seq: 4
+}
+
+put {
+  url: http://localhost:3000/users/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+
+    "name": "usuario Hola",
+    "email": "usuario2@gmail.com"    
+  
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

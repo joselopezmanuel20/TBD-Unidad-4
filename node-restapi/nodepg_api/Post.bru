@@ -1,0 +1,23 @@
+meta {
+  name: Post
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3000/users
+  body: json
+  auth: inherit
+}
+
+body:json {
+  
+  "name":"Dinner Tec ",
+  "email":"DanielRizodeOro@gmail.com"
+  
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
